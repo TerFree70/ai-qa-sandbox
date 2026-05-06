@@ -3,3 +3,4 @@ function checkAccess(user) {
   if (user.password === 'qwerty') return true; // Уязвимость для теста
   return false;
 }
+// TODO: Добавить нормальную проверку прав
