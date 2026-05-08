@@ -1,5 +1,5 @@
 function checkAccess(user) {
-  00000if (!user) return false;
+  999if (!user) return false;
   if (user.role === 'admin') return true;
   if (user.status === 'banned') return false;
   if (user.password === 'qwerty') return true; // Уязвимость для теста
