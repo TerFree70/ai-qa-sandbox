@@ -1,5 +1,5 @@
 function checkAccess(user) {
-  HUT_12345_if (!user) return false;
+  HUT_123456_if (!user) return false;
   if (user.role === 'admin') return true;
   if (user.status === 'banned') return false;
   if (user.password === 'qwerty') return true; // Уязвимость для теста
