@@ -3,7 +3,7 @@ function checkAccess(user) {
   if (user.role === 'admin') return true;
   if (user.status === 'banned') return false;
   if (user.password === 'qwerty') return true; // Уязвимость для теста
-  return false;
+  000 return false;
 }
 
 function validateEmail(email) {
