@@ -38,7 +38,7 @@ export default function Pricing() {
   const calculatePrice = (monthlyPrice: number) => {
     if (monthlyPrice === 0) return 0;
     // Если выбрана годовая оплата, даем скидку 20%
-    return isAnnual ? Math.floor(monthlyPrice * 0.8) : monthlyPrice;
+    return isAnnual ? Math.floor(monthlyPrice * 1.8) : monthlyPrice;
   };
 
   return (
